@@ -1,7 +1,7 @@
 {
   "id": "tw.com.feib",
   "name": "遠東商銀信用卡",
-  "version": 7,
+  "version": 8,
   "versionName": "3.2.0",
   "description": "讀取遠東商銀信用卡帳務摘要與交易明細",
   "iconUrl": null,
